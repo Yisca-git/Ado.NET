@@ -1,0 +1,16 @@
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\bin\Debug\Ado.NET.exe.config
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\bin\Debug\Ado.NET.exe
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\bin\Debug\Ado.NET.pdb
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\obj\Debug\Ado.NET.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\obj\Debug\Ado.NET.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\obj\Debug\Ado.NET.exe
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\obj\Debug\Ado.NET.pdb
+C:\Users\Owner\Documents\לימודים\C#\Ado.NET\Ado.NET\obj\Debug\Ado.NET.exe.config
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\bin\Debug\Ado.NET.exe.config
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\bin\Debug\Ado.NET.exe
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\bin\Debug\Ado.NET.pdb
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\obj\Debug\Ado.NET.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\obj\Debug\Ado.NET.exe.config
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\obj\Debug\Ado.NET.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\obj\Debug\Ado.NET.exe
+C:\Users\Owner\Documents\לימודים\API\Ado.NET\Ado.NET\obj\Debug\Ado.NET.pdb
